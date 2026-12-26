@@ -4,6 +4,8 @@
 
 <h1 align="center">SocialClaw</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ndesv21-socialclaw-6e86cc19/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ndesv21-socialclaw-6e86cc19)
+
 <p align="center">
   Social media scheduling CLI and OpenClaw skill for AI agents posting to X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, and Pinterest.
 </p>
